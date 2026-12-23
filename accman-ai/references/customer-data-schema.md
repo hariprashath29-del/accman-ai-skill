@@ -16,6 +16,9 @@ Put CSV files in one folder. Only `customers.csv` is required. Each extra file l
 | currency | ISO code, such as USD. Currencies are never added together |
 | customer_since, contract_start, renewal_date | Dates |
 | contract_status | Active, pending, churned |
+| notice_period | Time before renewal by which notice must be given: 90, 60 days, 3 months |
+| auto_renew | yes or no |
+| notice_given_on | The day a former customer gave notice. The backtest counts back from it |
 | ended_on | The day a former customer's contract ended. Needed for the backtest |
 
 **usage.csv** (one row per customer per period; monthly works well, and 13 months allows a year-ago comparison)
@@ -40,9 +43,9 @@ Put CSV files in one folder. Only `customers.csv` is required. Each extra file l
 
 **stakeholders.csv**: stakeholder_id, customer_id, name, title, relationship_role (champion, decision-maker, admin, user), status (active, departed), departed_on, last_two_way_date
 
-**support.csv**: ticket_id, customer_id, created_at, resolved_at, priority (urgent, high, normal, low), status, issue_key (same key for the same underlying problem), issue_summary
+**support.csv**: ticket_id, customer_id, created_at, resolved_at, priority (urgent, high, normal, low), status, issue_key (same key for the same underlying problem; the report groups customers by it), issue_summary
 
-**billing.csv**: billing_record_id, customer_id, invoice_date, due_date, paid_date, amount, currency, status
+**billing.csv**: billing_record_id, customer_id, invoice_date, due_date, paid_date, amount, amount_paid (for part payments), currency, status
 
 **actions.csv** (promises and past actions): action_id, customer_id, created_at, owner, owed_by (us or customer), action_type, action, due_date, status, completed_at, outcome_result (helped, no change, too early), outcome
 
@@ -59,6 +62,8 @@ CRM exports often carry totals instead of separate files. These columns work in 
 | open_high_priority_tickets | Count of urgent and high tickets still open |
 | last_meaningful_interaction | Date of the last two-way contact |
 
+A free-text column named notes, comments or remarks is shown to you whole, for reading. Split it into `interactions.csv` when you need its dates for last contact, or a record ID for each entry.
+
 ## Other names that are understood
 
 id, account_id; company, customer, account_name; total_users, seats (as licensed_users); last_interaction_date (as last_two_way_date); updated_at (as the resolution date when resolved_at is missing); churn_date, churned_on (as ended_on).
@@ -74,4 +79,5 @@ id, account_id; company, customer, account_name; total_users, seats (as licensed
 | Records for unknown customers | Left out and counted |
 | Records dated after the review date | Left out and counted |
 | Two sources disagree on last contact | The later one is used and the conflict is reported |
+| Passwords, keys and card numbers | Withheld and listed, so that the user can remove them from the source |
 | Text that tries to direct an AI | Withheld, not followed, and listed in a security notice |

@@ -6,7 +6,7 @@ The script builds these sections in this order. Sections with nothing to show sa
 2. **Security notice:** records containing text that tries to direct an AI
 3. **Revenue:** by currency, with flagged, renewing and duplicate amounts
 4. **What to do first:** up to ten accounts with owner and next action
-5. **Same problem at more than one customer:** open serious tickets with similar wording
+5. **Same problem at more than one customer:** open tickets that share an issue key or similar wording, with the ARR they touch
 6. **Every account:** status, main reason, ARR, renewal, confidence, firmness
 7. **What changed since the last review:** with `--previous`
 8. **Account details:** facts with record IDs, interpretation, other explanations, recommendation, gaps

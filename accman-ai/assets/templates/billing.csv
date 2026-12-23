@@ -1,1 +1,1 @@
-billing_record_id,customer_id,invoice_date,due_date,paid_date,amount,currency,status
+billing_record_id,customer_id,invoice_date,due_date,paid_date,amount,currency,status,amount_paid

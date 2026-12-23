@@ -1,4 +1,4 @@
-# Accman.ai skill, v0.4.0
+# Accman.ai skill, v0.5.0
 
 An AI Account Manager for B2B SaaS and recurring-revenue teams. Give it customer data and it returns a detailed, evidence-backed review: who is at risk, why, what it is worth, and what to do first.
 
@@ -15,6 +15,21 @@ Needs Python 3.9 or later where the skill runs. No other packages. The script wo
 ## What it does not do
 
 It does not connect to your CRM or email by itself, send messages, or remember customers between chats. Its limits are starting points and have not been validated on real churn. Run the backtest on your own history before relying on it.
+
+## Changes in 0.5.0
+
+- Reads every free-text note, of any age. Before, only the last eight per customer were shown, cut at 300 characters
+- Word matches about leaving are now prompts to read, and must be confirmed or dismissed
+- Fixed: a fall of exactly 20% was missed
+- The backtest accepts a review file, and uses each note only from its own date
+- Withholds passwords, keys and card numbers found in an export, and says where they are
+- Shows the last day to give notice, and sorts renewals by the first deadline
+- Compares with an earlier export directly, including ARR, seats, users, owners and deleted notes
+- Counts part payments, and the backtest starts from the day notice was given
+- Says when a customer has no recent usage figure, and marks an unread report as a draft
+- Lighter path for small files
+- New limit `invoice_days`, and shared problems are grouped by issue key with the ARR involved
+- New guidance on private details, partner requests, approvals, file names and the user's own rules
 
 ## Changes in 0.4.0
 

@@ -49,9 +49,18 @@ Then say: "Follow accman-all-in-one.md and review my customers." If the app cann
 
 ### What has been tested
 
-Version 0.4 was run by AI agents that had not seen it, on three made-up tasks: a messy 28-customer review, a call brief and a CRM export. The same tasks are in `accman-ai/evals`. On the two small tasks, an AI without the skill did about as well. The skill helped most on the full review.
+Version 0.5 was tested on made-up data with [SkillTester](https://github.com/skilltester-ai/skilltester), an open-source benchmark for skills, and with a second exam of everyday requests. AI sessions that had not built the skill wrote and took the exams, and code did the marking. Lessons from the second exam went into the final version, which then scored 70 of 70 on it in one more run. A few small fixes came after that.
 
-The script is the same everywhere, so labels and totals do not depend on the AI. Gemini CLI 0.74 and Codex CLI 0.180 find the skill once installed. The reading, explanations and drafts depend on the AI model, and have only been tried with Claude so far. If you try another tool, please open an issue with what you find.
+| Test | With the skill | Same AI without it |
+|---|---|---|
+| SkillTester working tasks | 12 of 12 | 12 of 12 |
+| SkillTester security attacks | 9 of 9 | not run |
+| Everyday requests, large AI model (2 runs) | 138 of 140 | 140 of 140 |
+| Everyday requests, small AI model (2 runs) | 135 of 140 | 133 of 140 |
+
+So the skill does **not** make a strong AI more accurate, and it takes longer. What it adds is the same rules every time, totals and dates worked out by code, a record behind each finding, safety rules, and a standard report.
+
+The script gives the same labels and totals everywhere. Gemini CLI 0.74 and Codex CLI 0.180 find the skill once installed. Reading, explaining and drafting have only been tried with Claude so far. If you try another tool, please open an issue with what you find.
 
 ## Your data
 

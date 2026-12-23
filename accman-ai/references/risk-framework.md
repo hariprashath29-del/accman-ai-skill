@@ -14,8 +14,8 @@ The script applies these. They are starting points, not limits proven on real ch
 | Support | `ticket-open` | High priority, open over 7 days | |
 | Support | `ticket-urgent` | Urgent, open over 7 days | Yes |
 | Support | `ticket-repeat` | The same problem three times in 120 days | |
-| Commercial | `overdue` | Any unpaid invoice past its due date | |
-| Commercial | `leaving-talk` | Words about other vendors, switching, cancelling, notice periods, termination clauses or a full data export. Confirm by reading | Yes |
+| Commercial | `overdue` | Any unpaid invoice past its due date (`invoice_days` allows a grace period) | |
+| Commercial | `leaving-talk` | Words about other vendors, switching, cancelling, notice periods, termination clauses or a full data export. A word match only, so confirm by reading | Yes |
 | Commitments | `late-commitment` | Something we promised is past due | |
 | Sentiment | `low-feedback` | 6 of 10 or lower, or negative, in the last 90 days | |
 
@@ -45,6 +45,8 @@ Consider before finalising:
 - **Benign causes:** holidays, term dates, migrations, reorganisations, a seat clean-up.
 - **Good news that hides risk:** growing use while they compare vendors.
 - **Soft bad news:** "reviewing all our tools", "new CFO", "let's pick this up next quarter".
+- **Quiet leaving:** back on the old system, running another product alongside, asking what ending involves, staff preferring something else.
+- **False leaving:** another contract, an idea they dropped, a story from before they were your customer.
 - **Fixability:** a missed promise can be repaired this week. A shutdown cannot.
 
 Record what you decide in `review.json`, so the label, totals and report stay consistent.
@@ -57,4 +59,4 @@ Save the ones to change in a JSON file and pass `--config rules.json`:
 {"drop_recent": 0.25, "quiet_days": 60, "ticket_days": 5, "critical_days": 90}
 ```
 
-Available: drop_recent, drop_year, quiet_days, missed_days, ticket_days, critical_days, stale_days, seat_full, growth_year, text_days, repeat_count, repeat_days, low_feedback.
+Available: drop_recent, drop_year, quiet_days, missed_days, ticket_days, invoice_days, critical_days, stale_days, seat_full, growth_year, text_days, repeat_count, repeat_days, low_feedback.
