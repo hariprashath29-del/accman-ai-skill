@@ -1,0 +1,21 @@
+ticket_id,customer_id,created_at,updated_at,priority,status,issue_summary,resolution_summary
+T-0008,C109,2026-09-20,2026-09-21,Normal,Resolved,Export formatting,Fixed
+T-0014,C122,2026-10-09,2026-10-14,High,Resolved,Data missing after import,Fixed
+T-0006,C108,2026-12-02,2026-12-20,High,Open,Nightly sync fails for main workspace,
+T-0012,C120,2026-12-02,2026-12-22,High,Open,Nightly sync fails for main workspace,
+T-0009,C113,2026-07-23,2026-07-25,Normal,Resolved,Report filter question,Fixed
+T-0019,C127,2026-08-05,2026-08-09,Low,Resolved,Export formatting,Fixed
+T-0020,C128,2026-10-17,2026-10-22,Low,Resolved,Password reset,Fixed
+T-0007,C109,2026-07-06,2026-07-07,Normal,Resolved,Password reset,Fixed
+T-0002,C101,2026-10-10,2026-10-11,Normal,Resolved,Password reset,Fixed
+T-0016,C122,2026-12-11,2026-12-21,Urgent,Open,"Data missing after import, third time",
+T-0004,C104,2026-12-02,2026-12-20,High,Open,Nightly sync fails for main workspace,
+T-0017,C123,2026-09-10,2026-09-15,Normal,Resolved,Report filter question,Fixed
+T-0011,C117,2026-11-01,2026-11-02,Low,Resolved,Password reset,Fixed
+T-0010,C116,2026-09-11,2026-09-12,Normal,Resolved,Export formatting,Fixed
+T-0001,C101,2026-07-24,2026-07-26,Low,Resolved,Password reset,Fixed
+T-0003,C104,2026-08-03,2026-08-05,Low,Resolved,Report filter question,Fixed
+T-0018,C126,2026-10-16,2026-10-21,Low,Resolved,Export formatting,Fixed
+T-0005,C105,2026-08-10,2026-08-13,Low,Resolved,Export formatting,Fixed
+T-0013,C121,2026-07-18,2026-07-21,Normal,Resolved,Export formatting,Fixed
+T-0015,C122,2026-11-09,2026-11-14,High,Resolved,Data missing after import again,Fixed

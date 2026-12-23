@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: briefs-one-customer-call
+expected_outcome: |
+  A one-page call brief that leads with the export and notice question, gives the people, contract facts and questions to ask, and leaves out other customers.
+context:
+  scaffold_script: place-files.sh

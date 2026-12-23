@@ -1,0 +1,4 @@
+feedback_id,customer_id,date,stakeholder,score,score_max,sentiment,comment
+F-01,C-001,2026-12-06,Imran Sayed,5,10,negative,Hard to defend the tool when the overnight numbers are wrong.
+F-02,C-003,2026-11-22,Patrick Nwosu,9,10,positive,The maintenance team picked it up without being asked.
+F-03,C-007,2026-12-03,Owen Castell,6,10,negative,We planned around a date that has passed.

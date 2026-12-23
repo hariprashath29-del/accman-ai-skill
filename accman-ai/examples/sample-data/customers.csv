@@ -1,0 +1,11 @@
+customer_id,company_name,industry,account_owner,plan,arr,mrr,currency,customer_since,contract_start,renewal_date,contract_status,ended_on
+C-001,Harbour Freightways,Logistics,Meera Joshi,Business,148000,,USD,2024-01-31,2026-01-30,2027-01-30,Active,
+C-002,Willowbrook Schools,Education,Jonas Weber,Team,46000,,USD,2025-07-01,2026-07-01,2027-07-01,Active,
+C-003,Cobalt Grid,Energy,Meera Joshi,Business,188000,,USD,2024-07-12,2026-07-12,2027-07-12,Active,
+C-004,Juno Media,Media,Tara Singh,Business,96000,,USD,2025-01-16,2026-01-16,2027-01-16,Active,
+C-005,Ledger Lane,Fintech,Jonas Weber,Business,84000,,EUR,2025-04-06,2026-04-06,2027-04-06,Active,
+C-006,Pine & Mercer Legal,Legal services,Tara Singh,Team,66000,,USD,2024-03-21,2026-03-21,2027-03-21,Active,
+C-007,Tidewater Robotics,Robotics,Meera Joshi,Team,58000,,USD,2025-05-22,2026-05-22,2027-05-22,Active,
+C-008,Newfield Dairy,Food,Jonas Weber,Team,,2500,USD,,,,Active,
+C-009,Parcel Pine,Logistics,Tara Singh,Team,38000,,USD,2024-10-20,2025-10-20,2026-10-20,Churned,2026-10-20
+C-010,Dovetail People,HR services,Jonas Weber,Business,52000,,USD,2024-08-24,2025-08-24,2026-08-24,Churned,2026-08-24

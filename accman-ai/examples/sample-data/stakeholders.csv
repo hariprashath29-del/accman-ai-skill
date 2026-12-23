@@ -1,0 +1,19 @@
+stakeholder_id,customer_id,name,title,relationship_role,status,departed_on,last_two_way_date
+S-001,C-001,Dana Whitlock,VP Operations,Decision-maker,Active,,2026-11-01
+S-002,C-001,Imran Sayed,Systems Manager,Champion,Active,,2026-12-14
+S-003,C-002,Hannah Brandt,Director of Curriculum,Decision-maker,Active,,2026-12-11
+S-004,C-002,Diego Paz,Learning Analyst,Champion,Active,,2026-12-13
+S-005,C-003,Ingrid Solberg,CIO,Decision-maker,Active,,2026-12-09
+S-006,C-003,Patrick Nwosu,Head of Analytics,Champion,Active,,2026-12-18
+S-007,C-004,Colin Mercer,Chief Revenue Officer,Decision-maker,Active,,2026-12-05
+S-008,C-004,Aisha Bello,Audience Director,Champion,Departed,2026-11-20,2026-11-13
+S-009,C-005,Farah Siddiq,CFO,Decision-maker,Active,,2026-12-03
+S-010,C-005,Ben Oduya,Finance Operations,Champion,Active,,2026-12-12
+S-011,C-006,Judith Armitage,COO,Decision-maker,Active,,2026-12-08
+S-012,C-006,Leo Santangelo,Systems Manager,Champion,Active,,2026-12-16
+S-013,C-007,Owen Castell,CTO,Decision-maker,Active,,2026-12-04
+S-014,C-007,Bea Lindqvist,Fleet Support Lead,Champion,Active,,2026-12-15
+S-015,C-009,Ruth Calder,Operations Director,Decision-maker,Active,,2026-07-26
+S-016,C-009,Sam Ito,Dispatch Lead,Champion,Active,,2026-10-04
+S-017,C-010,Marc Dufour,COO,Decision-maker,Active,,2026-08-05
+S-018,C-010,Lina Hoff,HR Systems Lead,Champion,Active,,2026-08-14

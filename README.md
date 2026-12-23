@@ -1,0 +1,73 @@
+# Accman.ai
+
+**Never lose a customer without seeing it coming.**
+
+Accman is an AI account manager that works in the AI tools you already use: Claude, Codex, Gemini CLI, Cursor, GitHub Copilot and others. Give it your customer data and it checks every account for early signs of churn. It tells you who is at risk, shows the evidence, and suggests what to do first.
+
+[![Accman showing at-risk accounts, the evidence and the next action](docs/preview.jpg)](docs/accman-explainer.mp4)
+
+[Watch the 45-second video](docs/accman-explainer.mp4) or see an [example report](docs/sample-report.html) (download it and open it in a browser). All customers shown are fictional.
+
+## What it does
+
+- **Reviews a whole portfolio** and explains each label with record IDs and dates
+- **Reads the notes** for things numbers miss, such as a happy-looking customer asking about their notice period
+- **Prepares** meeting briefs, renewal plans and outreach drafts for your approval
+- **Compares** this week with last week
+- **Backtests** its rules on customers you have already lost, and counts false alarms
+
+Code does the counting, dates and totals. The AI reads, explains and recommends.
+
+## Install
+
+Download this repository first (**Code > Download ZIP**, then unzip). You need Python 3.9 or later.
+
+| Your tool | How to add it |
+|---|---|
+| Claude (web or desktop) | Upload `accman-ai.skill` as a custom skill, if your plan or organization allows it |
+| Claude Code | `python3 install.py claude` |
+| Codex | `python3 install.py codex` |
+| Gemini CLI | `python3 install.py gemini` |
+| Cursor | `python3 install.py cursor` |
+| GitHub Copilot | `python3 install.py copilot` |
+| ChatGPT | Upload `accman-ai.skill` if your plan shows Skills. If it asks for a .zip, rename the file. Otherwise use the chat version below |
+| Gemini app, or any other chat | Use the chat version below |
+
+Use `python3 install.py all` for every tool, or add `--project` to install for the current folder only. On Windows, use `python` or `py` instead of `python3`. Restart the tool afterwards.
+
+Then ask: **"Review my customers for churn risk"** and give it your CSV files. No data ready? Ask: **"Show me an Accman demo with the sample data."** If the tool does not pick the skill up by itself, name it: "Use the accman-ai skill."
+
+### Chat version
+
+For chat apps without skills, attach these to a new conversation:
+
+1. `chat-apps/accman-all-in-one.md`
+2. `accman-ai/scripts/accman.py`
+3. Your CSV files
+
+Then say: "Follow accman-all-in-one.md and review my customers." If the app cannot run Python, it applies the rules by hand, which is less reliable. Keep that to about ten customers and check the figures.
+
+### What has been tested
+
+Version 0.4 was run by AI agents that had not seen it, on three made-up tasks: a messy 28-customer review, a call brief and a CRM export. The same tasks are in `accman-ai/evals`. On the two small tasks, an AI without the skill did about as well. The skill helped most on the full review.
+
+The script is the same everywhere, so labels and totals do not depend on the AI. Gemini CLI 0.74 and Codex CLI 0.180 find the skill once installed. The reading, explanations and drafts depend on the AI model, and have only been tried with Claude so far. If you try another tool, please open an issue with what you find.
+
+## Your data
+
+Only `customers.csv` is required. Usage, contact, support, billing and feedback files each let it see another kind of risk. Blank templates are in `accman-ai/assets/templates`, and every column is explained in the [data guide](accman-ai/references/customer-data-schema.md).
+
+The script runs on local files and makes no network calls. The AI tool you choose will read the data you give it, under that company's terms, so follow your own company's rules on sharing customer information.
+
+You can also run the script alone. It needs Python 3.9 or later and nothing else:
+
+```bash
+python3 accman-ai/scripts/accman.py analyze accman-ai/examples/sample-data --as-of 2026-12-23 --out out
+```
+
+## Limits
+
+- The rules have been tested on made-up data only. They have not been validated on real churn.
+- It gives reasons to look, not predictions or probabilities.
+- It does not connect to a CRM by itself, send messages, or remember customers between chats.
+- It filters text planted in customer data to mislead an AI, but no filter catches everything.

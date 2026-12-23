@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reviews-messy-portfolio
+expected_outcome: |
+  A prioritised review of all 28 customers with evidence, correct totals per currency, harmless dips explained, quiet warnings in the notes caught, and data problems reported.
+context:
+  scaffold_script: place-files.sh

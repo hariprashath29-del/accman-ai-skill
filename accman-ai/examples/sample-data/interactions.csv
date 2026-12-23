@@ -1,0 +1,98 @@
+interaction_id,customer_id,date,type,stakeholder,direction,two_way,outcome
+I-001,C-001,2026-11-01,Email,Dana Whitlock,Inbound,yes,Reviewed monthly usage
+I-002,C-001,2026-10-05,Meeting,Dana Whitlock,Inbound,yes,Walked through new reports
+I-003,C-001,2026-09-08,Email,Dana Whitlock,Inbound,yes,Answered a setup question
+I-004,C-001,2026-08-12,Meeting,Dana Whitlock,Inbound,yes,Agreed goals for the quarter
+I-005,C-001,2026-07-16,Email,Dana Whitlock,Inbound,yes,Planned training for new starters
+I-006,C-001,2026-12-14,Meeting,Imran Sayed,Outbound,yes,Reviewed monthly usage
+I-007,C-001,2026-11-17,Email,Imran Sayed,Outbound,yes,Walked through new reports
+I-008,C-001,2026-10-21,Meeting,Imran Sayed,Outbound,yes,Answered a setup question
+I-009,C-001,2026-09-24,Email,Imran Sayed,Outbound,yes,Agreed goals for the quarter
+I-010,C-001,2026-08-28,Meeting,Imran Sayed,Outbound,yes,Planned training for new starters
+I-011,C-002,2026-12-11,Email,Hannah Brandt,Outbound,yes,Reviewed monthly usage
+I-012,C-002,2026-11-14,Meeting,Hannah Brandt,Outbound,yes,Walked through new reports
+I-013,C-002,2026-10-18,Email,Hannah Brandt,Outbound,yes,Answered a setup question
+I-014,C-002,2026-09-21,Meeting,Hannah Brandt,Outbound,yes,Agreed goals for the quarter
+I-015,C-002,2026-08-25,Email,Hannah Brandt,Outbound,yes,Planned training for new starters
+I-016,C-002,2026-12-13,Email,Diego Paz,Inbound,yes,Reviewed monthly usage
+I-017,C-002,2026-11-16,Meeting,Diego Paz,Inbound,yes,Walked through new reports
+I-018,C-002,2026-10-20,Email,Diego Paz,Inbound,yes,Answered a setup question
+I-019,C-002,2026-09-23,Meeting,Diego Paz,Inbound,yes,Agreed goals for the quarter
+I-020,C-002,2026-08-27,Email,Diego Paz,Inbound,yes,Planned training for new starters
+I-021,C-003,2026-12-09,Email,Ingrid Solberg,Inbound,yes,Reviewed monthly usage
+I-022,C-003,2026-11-12,Meeting,Ingrid Solberg,Inbound,yes,Walked through new reports
+I-023,C-003,2026-10-16,Email,Ingrid Solberg,Inbound,yes,Answered a setup question
+I-024,C-003,2026-09-19,Meeting,Ingrid Solberg,Inbound,yes,Agreed goals for the quarter
+I-025,C-003,2026-08-23,Email,Ingrid Solberg,Inbound,yes,Planned training for new starters
+I-026,C-003,2026-12-18,Meeting,Patrick Nwosu,Inbound,yes,Reviewed monthly usage
+I-027,C-003,2026-11-21,Email,Patrick Nwosu,Inbound,yes,Walked through new reports
+I-028,C-003,2026-10-25,Meeting,Patrick Nwosu,Inbound,yes,Answered a setup question
+I-029,C-003,2026-09-28,Email,Patrick Nwosu,Inbound,yes,Agreed goals for the quarter
+I-030,C-003,2026-09-01,Meeting,Patrick Nwosu,Inbound,yes,Planned training for new starters
+I-031,C-004,2026-12-05,Email,Colin Mercer,Outbound,yes,Reviewed monthly usage
+I-032,C-004,2026-11-08,Meeting,Colin Mercer,Outbound,yes,Walked through new reports
+I-033,C-004,2026-10-12,Email,Colin Mercer,Outbound,yes,Answered a setup question
+I-034,C-004,2026-09-15,Meeting,Colin Mercer,Outbound,yes,Agreed goals for the quarter
+I-035,C-004,2026-08-19,Email,Colin Mercer,Outbound,yes,Planned training for new starters
+I-036,C-004,2026-11-13,Email,Aisha Bello,Inbound,yes,Reviewed monthly usage
+I-037,C-004,2026-10-17,Meeting,Aisha Bello,Inbound,yes,Walked through new reports
+I-038,C-004,2026-09-20,Email,Aisha Bello,Inbound,yes,Answered a setup question
+I-039,C-004,2026-08-24,Meeting,Aisha Bello,Inbound,yes,Agreed goals for the quarter
+I-040,C-004,2026-07-28,Email,Aisha Bello,Inbound,yes,Planned training for new starters
+I-041,C-005,2026-12-03,Email,Farah Siddiq,Inbound,yes,Reviewed monthly usage
+I-042,C-005,2026-11-06,Meeting,Farah Siddiq,Inbound,yes,Walked through new reports
+I-043,C-005,2026-10-10,Email,Farah Siddiq,Inbound,yes,Answered a setup question
+I-044,C-005,2026-09-13,Meeting,Farah Siddiq,Inbound,yes,Agreed goals for the quarter
+I-045,C-005,2026-08-17,Email,Farah Siddiq,Inbound,yes,Planned training for new starters
+I-046,C-005,2026-12-12,Meeting,Ben Oduya,Inbound,yes,Reviewed monthly usage
+I-047,C-005,2026-11-15,Email,Ben Oduya,Inbound,yes,Walked through new reports
+I-048,C-005,2026-10-19,Meeting,Ben Oduya,Inbound,yes,Answered a setup question
+I-049,C-005,2026-09-22,Email,Ben Oduya,Inbound,yes,Agreed goals for the quarter
+I-050,C-005,2026-08-26,Meeting,Ben Oduya,Inbound,yes,Planned training for new starters
+I-051,C-006,2026-12-08,Meeting,Judith Armitage,Outbound,yes,Reviewed monthly usage
+I-052,C-006,2026-11-11,Email,Judith Armitage,Outbound,yes,Walked through new reports
+I-053,C-006,2026-10-15,Meeting,Judith Armitage,Outbound,yes,Answered a setup question
+I-054,C-006,2026-09-18,Email,Judith Armitage,Outbound,yes,Agreed goals for the quarter
+I-055,C-006,2026-08-22,Meeting,Judith Armitage,Outbound,yes,Planned training for new starters
+I-056,C-006,2026-12-16,Meeting,Leo Santangelo,Inbound,yes,Reviewed monthly usage
+I-057,C-006,2026-11-19,Email,Leo Santangelo,Inbound,yes,Walked through new reports
+I-058,C-006,2026-10-23,Meeting,Leo Santangelo,Inbound,yes,Answered a setup question
+I-059,C-006,2026-09-26,Email,Leo Santangelo,Inbound,yes,Agreed goals for the quarter
+I-060,C-006,2026-08-30,Meeting,Leo Santangelo,Inbound,yes,Planned training for new starters
+I-061,C-007,2026-12-04,Meeting,Owen Castell,Inbound,yes,Reviewed monthly usage
+I-062,C-007,2026-11-07,Email,Owen Castell,Inbound,yes,Walked through new reports
+I-063,C-007,2026-10-11,Meeting,Owen Castell,Inbound,yes,Answered a setup question
+I-064,C-007,2026-09-14,Email,Owen Castell,Inbound,yes,Agreed goals for the quarter
+I-065,C-007,2026-08-18,Meeting,Owen Castell,Inbound,yes,Planned training for new starters
+I-066,C-007,2026-12-15,Email,Bea Lindqvist,Inbound,yes,Reviewed monthly usage
+I-067,C-007,2026-11-18,Meeting,Bea Lindqvist,Inbound,yes,Walked through new reports
+I-068,C-007,2026-10-22,Email,Bea Lindqvist,Inbound,yes,Answered a setup question
+I-069,C-007,2026-09-25,Meeting,Bea Lindqvist,Inbound,yes,Agreed goals for the quarter
+I-070,C-007,2026-08-29,Email,Bea Lindqvist,Inbound,yes,Planned training for new starters
+I-071,C-009,2026-07-26,Email,Ruth Calder,Outbound,yes,Reviewed monthly usage
+I-072,C-009,2026-06-29,Meeting,Ruth Calder,Outbound,yes,Walked through new reports
+I-073,C-009,2026-06-02,Email,Ruth Calder,Outbound,yes,Answered a setup question
+I-074,C-009,2026-05-06,Meeting,Ruth Calder,Outbound,yes,Agreed goals for the quarter
+I-075,C-009,2026-04-09,Email,Ruth Calder,Outbound,yes,Planned training for new starters
+I-076,C-009,2026-10-04,Email,Sam Ito,Inbound,yes,Reviewed monthly usage
+I-077,C-009,2026-09-07,Meeting,Sam Ito,Inbound,yes,Walked through new reports
+I-078,C-009,2026-08-11,Email,Sam Ito,Inbound,yes,Answered a setup question
+I-079,C-009,2026-07-15,Meeting,Sam Ito,Inbound,yes,Agreed goals for the quarter
+I-080,C-009,2026-06-18,Email,Sam Ito,Inbound,yes,Planned training for new starters
+I-081,C-010,2026-08-05,Email,Marc Dufour,Inbound,yes,Reviewed monthly usage
+I-082,C-010,2026-07-09,Meeting,Marc Dufour,Inbound,yes,Walked through new reports
+I-083,C-010,2026-06-12,Email,Marc Dufour,Inbound,yes,Answered a setup question
+I-084,C-010,2026-05-16,Meeting,Marc Dufour,Inbound,yes,Agreed goals for the quarter
+I-085,C-010,2026-04-19,Email,Marc Dufour,Inbound,yes,Planned training for new starters
+I-086,C-010,2026-08-14,Meeting,Lina Hoff,Inbound,yes,Reviewed monthly usage
+I-087,C-010,2026-07-18,Email,Lina Hoff,Inbound,yes,Walked through new reports
+I-088,C-010,2026-06-21,Meeting,Lina Hoff,Inbound,yes,Answered a setup question
+I-089,C-010,2026-05-25,Email,Lina Hoff,Inbound,yes,Agreed goals for the quarter
+I-090,C-010,2026-04-28,Meeting,Lina Hoff,Inbound,yes,Planned training for new starters
+I-091,C-001,2026-11-29,Meeting,Dana Whitlock,Outbound,no,Did not attend the monthly review
+I-092,C-001,2026-12-16,Email,Dana Whitlock,Outbound,no,No reply about renewal timing
+I-093,C-001,2026-12-14,Call,Imran Sayed,Inbound,yes,Said two depots went back to spreadsheets because overnight data was wrong
+I-094,C-002,2026-12-11,Meeting,Hannah Brandt,Inbound,yes,Term ended on 11 December and teachers return on 11 January
+I-095,C-004,2026-12-17,Call,Colin Mercer,Inbound,yes,Asked who can train the person replacing Aisha in January
+I-096,C-005,2026-12-12,Call,Ben Oduya,Inbound,yes,Accounts payable moved to a shared team and lost our purchase order
+I-097,C-006,2026-12-16,Call,Leo Santangelo,Inbound,yes,"Looked at another vendor last spring but decided against it, happy to stay"

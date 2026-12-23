@@ -1,0 +1,11 @@
+# Never commit real customer data
+/data/
+/customer-data/
+/out/
+/*.csv
+facts.json
+review.json
+rules.json
+
+__pycache__/
+.DS_Store

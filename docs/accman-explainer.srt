@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:02,552
+Most customers don't leave suddenly.
+
+2
+00:00:02,802 --> 00:00:04,006
+They go quiet first.
+
+3
+00:00:04,456 --> 00:00:05,440
+Fewer logins.
+
+4
+00:00:05,641 --> 00:00:06,621
+A missed meeting.
+
+5
+00:00:06,822 --> 00:00:08,007
+An unanswered email.
+
+6
+00:00:08,507 --> 00:00:11,515
+The signs are there. They're just scattered across all your tools.
+
+7
+00:00:12,115 --> 00:00:17,146
+Meet Accman: an AI account manager that works in the AI tools you already use.
+
+8
+00:00:17,596 --> 00:00:21,971
+Give it your customer data, and it checks every account for early signs of churn.
+
+9
+00:00:22,370 --> 00:00:26,173
+It shows who's at risk, the evidence behind it, and what to do first.
+
+10
+00:00:26,673 --> 00:00:31,132
+Code does the math. AI reads the notes, and catches what the numbers miss.
+
+11
+00:00:31,481 --> 00:00:35,607
+Like a happy-looking customer who quietly asks about their notice period.
+
+12
+00:00:36,158 --> 00:00:37,576
+It can't predict the future.
+
+13
+00:00:37,776 --> 00:00:40,597
+But it shows you where to look, while there's still time to act.
+
+14
+00:00:41,197 --> 00:00:44,034
+Accman. Never lose a customer without seeing it coming.
