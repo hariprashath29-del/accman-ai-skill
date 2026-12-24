@@ -8,6 +8,8 @@ Accman is an AI account manager that works in the AI tools you already use: Clau
 
 [Watch the 45-second video](docs/accman-explainer.mp4) or see an [example report](docs/sample-report.html) (download it and open it in a browser). All customers shown are fictional.
 
+> **Built with Claude.** The idea and direction are by Hari Prashath. Claude, the AI made by Anthropic, wrote the skill, the script, the tests and the video, which uses an AI voice. This is an independent project, not an Anthropic product.
+
 ## What it does
 
 - **Reviews a whole portfolio** and explains each label with record IDs and dates
